@@ -9,7 +9,8 @@ import net.neoforged.neoforge.network.IContainerFactory;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import org.mob.to_the_sky_2_core.ToTheSky2Core;
-import org.mob.to_the_sky_2_core.screen.menu.*;
+import org.mob.to_the_sky_2_core.screen.menu.CoreCrafterControllerMenu;
+import org.mob.to_the_sky_2_core.screen.menu.NexusFactoryControllerMenu;
 
 public class ModMenuTypes {
     public static final DeferredRegister<MenuType<?>> MENUS =

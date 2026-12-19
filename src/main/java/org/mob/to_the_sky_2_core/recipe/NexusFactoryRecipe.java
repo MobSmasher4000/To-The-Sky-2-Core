@@ -10,11 +10,7 @@ import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.crafting.Ingredient;
-import net.minecraft.world.item.crafting.Recipe;
-import net.minecraft.world.item.crafting.RecipeInput;
-import net.minecraft.world.item.crafting.RecipeSerializer;
-import net.minecraft.world.item.crafting.RecipeType;
+import net.minecraft.world.item.crafting.*;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.material.Fluid;
 import net.neoforged.neoforge.fluids.FluidStack;
@@ -114,7 +110,7 @@ public class NexusFactoryRecipe implements Recipe<RecipeInput> {
 
     public static class Type implements RecipeType<NexusFactoryRecipe> {
         public static final Type INSTANCE = new Type();
-        public static final String ID = "printer_3d";
+        public static final String ID = "nexus_factory";
     }
 
     public record FluidEntry(Fluid fluid, int amount) {
