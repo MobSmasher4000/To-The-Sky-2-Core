@@ -37,7 +37,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         registerTieredItems("core", core_map);
         registerTieredItems("shard", shard_map);
 
-
+        simpleItem(ModItems.COMPLETION_TROPHY);
 
     }
 

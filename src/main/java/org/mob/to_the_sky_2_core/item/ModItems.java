@@ -10,6 +10,9 @@ public class ModItems {
     public static final DeferredRegister.Items ITEMS =
             DeferredRegister.createItems(ToTheSky2Core.MOD_ID);
 
+    public static final DeferredItem<Item> COMPLETION_TROPHY = ITEMS.register("completion_trophy",
+            () -> new Item(new Item.Properties()));
+
 //    tier 1
     public static final DeferredItem<Item> TIER_1_SMALL_CORE = ITEMS.register("tier_1_small_core",
         () -> new Item(new Item.Properties()));

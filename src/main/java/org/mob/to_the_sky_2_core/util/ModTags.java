@@ -8,7 +8,6 @@ import net.minecraft.world.level.block.Block;
 
 import static org.mob.to_the_sky_2_core.ToTheSky2Core.resourceLocation;
 
-
 public class ModTags {
     public static class Blocks{
 

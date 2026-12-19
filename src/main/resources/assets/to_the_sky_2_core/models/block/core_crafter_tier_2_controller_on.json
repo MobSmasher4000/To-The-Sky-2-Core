@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "to_the_sky_2_core:block/core_crafter/t2/side",
+    "east": "to_the_sky_2_core:block/core_crafter/t2/side",
+    "north": "to_the_sky_2_core:block/core_crafter/t2/front_formed",
+    "particle": "to_the_sky_2_core:block/core_crafter/t2/side",
+    "south": "to_the_sky_2_core:block/core_crafter/t2/side",
+    "up": "to_the_sky_2_core:block/core_crafter/t2/side",
+    "west": "to_the_sky_2_core:block/core_crafter/t2/side"
+  }
+}

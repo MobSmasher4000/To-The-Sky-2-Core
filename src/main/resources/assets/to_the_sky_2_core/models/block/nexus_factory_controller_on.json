@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "to_the_sky_2_core:block/nexus_factory/side",
+    "east": "to_the_sky_2_core:block/nexus_factory/side",
+    "north": "to_the_sky_2_core:block/nexus_factory/front_formed",
+    "particle": "to_the_sky_2_core:block/nexus_factory/side",
+    "south": "to_the_sky_2_core:block/nexus_factory/side",
+    "up": "to_the_sky_2_core:block/nexus_factory/side",
+    "west": "to_the_sky_2_core:block/nexus_factory/side"
+  }
+}

@@ -1,5 +1,7 @@
 {
   "creative_tab.tts2_tab": "To The Sky 2 Core",
+  "item.to_the_sky_2_core.completion_trophy": "Completion Trophy",
+
   "item.to_the_sky_2_core.tier_1_small_core": "Tier 1 Small Core",
   "item.to_the_sky_2_core.tier_2_small_core": "Tier 2 Small Core",
   "item.to_the_sky_2_core.tier_3_small_core": "Tier 3 Small Core",
@@ -22,5 +24,11 @@
 
   "item.to_the_sky_2_core.tier_1_large_shard": "Tier 1 Large Shard",
   "item.to_the_sky_2_core.tier_2_large_shard": "Tier 2 Large Shard",
-  "item.to_the_sky_2_core.tier_3_large_shard": "Tier 3 Large Shard"
+  "item.to_the_sky_2_core.tier_3_large_shard": "Tier 3 Large Shard",
+
+  "block.to_the_sky_2_core.core_crafter_tier_1_controller": "Tier 1 Core Crafter",
+  "block.to_the_sky_2_core.core_crafter_tier_2_controller": "Tier 2 Core Crafter",
+  "block.to_the_sky_2_core.core_crafter_tier_3_controller": "Tier 3 Core Crafter",
+  "block.to_the_sky_2_core.nexus_factory_controller": "Nexus Factory",
+  "category.to_the_sky_2_core.core_crafter": "Core Crafter Recipes"
 }

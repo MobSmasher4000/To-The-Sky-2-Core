@@ -1,0 +1,5 @@
+// 1.21.1	2026-12-19T21:28:41.0530136	Loot Tables
+ffc0c663e7e1b929b682645c6f12d8355ff46e37 data/to_the_sky_2_core/loot_table/blocks/core_crafter_tier_1_controller.json
+94fc6049807d2080c362c83e55da64a58fe2de62 data/to_the_sky_2_core/loot_table/blocks/core_crafter_tier_2_controller.json
+e02516b4bec215885dfcd35edf2ab5e53746fe6f data/to_the_sky_2_core/loot_table/blocks/core_crafter_tier_3_controller.json
+585213a4ce74b6e8dcaef23578a7010e9ddbd2d9 data/to_the_sky_2_core/loot_table/blocks/nexus_factory_controller.json

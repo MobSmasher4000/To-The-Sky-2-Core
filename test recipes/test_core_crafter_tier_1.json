@@ -1,0 +1,28 @@
+{
+  "type": "to_the_sky_2_core:core_crafter",
+  "tier": 1,
+  "fluids": [
+    {
+    "amount": 100,
+    "fluid": "minecraft:water"
+  }
+  ],
+  "ingredients": [
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:oak_log"
+      }
+    },
+    {
+      "count": 6,
+      "ingredient": {
+        "item": "minecraft:dirt"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "minecraft:diamond"
+  }
+}
