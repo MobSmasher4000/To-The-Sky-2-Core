@@ -35,8 +35,6 @@ public class NexusFactoryControllerBlock extends BaseEntityBlock {
     public static final DirectionProperty FACING = BlockStateProperties.HORIZONTAL_FACING;
     public static final BooleanProperty FORMED = BooleanProperty.create("formed");
 
-    private final MultiblockPattern pattern = MultiblockPatterns.NEXUS_FACTORY;
-
     public NexusFactoryControllerBlock() {
         super(Properties.ofFullCopy(Blocks.IRON_BLOCK).requiresCorrectToolForDrops());
         this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(FORMED, false));
@@ -47,7 +45,7 @@ public class NexusFactoryControllerBlock extends BaseEntityBlock {
         return CODEC;
     }
 
-    public MultiblockPattern getPattern(){return this.pattern;}
+    public MultiblockPattern getPattern(){return MultiblockPatterns.NEXUS_FACTORY;}
 
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {

@@ -97,7 +97,7 @@ public class CoreCrafterRecipeCategory implements IRecipeCategory<CoreCrafterRec
 
         // Fluid tanks
         int fluidBaseX = 10;
-        int fluidBaseY = 10;
+        int fluidBaseY = 10 + 20;
         List<FluidStack> fluids = recipe.getFluidInputs();
 
         for (int i = 0; i < fluids.size(); i++) {
@@ -115,7 +115,7 @@ public class CoreCrafterRecipeCategory implements IRecipeCategory<CoreCrafterRec
 
         // Item inputs
         int itemBaseX = fluidBaseX + (fluidCols * slotSize) + (fluidCols > 0 ? 10 : 0);
-        int itemBaseY = 10;
+        int itemBaseY = 10 + 20;
 
         List<Ingredient> inputs = recipe.getIngredientsList();
         List<Integer> counts = recipe.getInputCounts();
@@ -145,7 +145,7 @@ public class CoreCrafterRecipeCategory implements IRecipeCategory<CoreCrafterRec
         int arrowX = itemBaseX + 54 + 10;
         int outputX = arrowX + 24 + 10;
 
-        builder.addSlot(RecipeIngredientRole.OUTPUT, outputX, 27)
+        builder.addSlot(RecipeIngredientRole.OUTPUT, outputX, 27 + 20)
                 .addItemStack(recipe.getResultItem(null));
 
         Block machineBlock;
