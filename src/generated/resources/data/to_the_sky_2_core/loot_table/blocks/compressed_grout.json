@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "to_the_sky_2_core:compressed_grout"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "to_the_sky_2_core:blocks/compressed_grout"
+}

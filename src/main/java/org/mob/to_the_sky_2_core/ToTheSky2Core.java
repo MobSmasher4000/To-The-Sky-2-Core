@@ -12,6 +12,7 @@ import net.neoforged.neoforge.event.server.ServerStartingEvent;
 import org.mob.to_the_sky_2_core.block.ModBlocks;
 import org.mob.to_the_sky_2_core.block.custom.multiblock.MultiblockPatterns;
 import org.mob.to_the_sky_2_core.block.entity.ModBlockEntities;
+import org.mob.to_the_sky_2_core.fluid.ModFluids;
 import org.mob.to_the_sky_2_core.item.ModItems;
 import org.mob.to_the_sky_2_core.recipe.ModRecipes;
 import org.mob.to_the_sky_2_core.screen.ModMenuTypes;
@@ -32,6 +33,7 @@ public class ToTheSky2Core {
         ModBlockEntities.register(modEventBus);
         ModRecipes.register(modEventBus);
         ModMenuTypes.register(modEventBus);
+        ModFluids.register(modEventBus);
         ModCreativeModTabs.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(this);

@@ -30,5 +30,52 @@
   "block.to_the_sky_2_core.core_crafter_tier_2_controller": "Tier 2 Core Crafter",
   "block.to_the_sky_2_core.core_crafter_tier_3_controller": "Tier 3 Core Crafter",
   "block.to_the_sky_2_core.nexus_factory_controller": "Nexus Factory",
-  "category.to_the_sky_2_core.core_crafter": "Core Crafter Recipes"
+  "category.to_the_sky_2_core.core_crafter": "Core Crafter Recipes",
+
+  "fluid_type.to_the_sky_2_core.molten_grout": "Molten Grout",
+  "item.to_the_sky_2_core.molten_grout_bucket": "Molten Grout Bucket",
+  "block.to_the_sky_2_core.molten_grout_block": "Molten Grout",
+
+  "item.to_the_sky_2_core.create_core": "Create Nexus",
+  "item.to_the_sky_2_core.mekanism_core": "Mekanism Core",
+  "item.to_the_sky_2_core.botania_core": "Botania Core",
+  "item.to_the_sky_2_core.immersive_engineering_core": "Immersive Engineering Core",
+  "item.to_the_sky_2_core.draconic_evolution_core": "Draconic Evolution Core",
+  "item.to_the_sky_2_core.powah_core": "Powah Core",
+  "item.to_the_sky_2_core.oritech_core": "Oritech Core",
+  "item.to_the_sky_2_core.ars_nouveau_core": "Ars Nouveau Core",
+  "item.to_the_sky_2_core.flux_networks_core": "Flux Networks Core",
+  "item.to_the_sky_2_core.jdt_core": "Just Dire Things Core",
+
+  "item.to_the_sky_2_core.create_shard": "Create Shard",
+  "item.to_the_sky_2_core.mekanism_shard": "Mekanism Shard",
+  "item.to_the_sky_2_core.botania_shard": "Botania Shard",
+  "item.to_the_sky_2_core.immersive_engineering_shard": "Immersive Engineering Shard",
+  "item.to_the_sky_2_core.draconic_evolution_shard": "Draconic Evolution Shard",
+  "item.to_the_sky_2_core.powah_shard": "Powah Shard",
+  "item.to_the_sky_2_core.oritech_shard": "Oritech Shard",
+  "item.to_the_sky_2_core.ars_nouveau_shard": "Ars Nouveau Shard",
+  "item.to_the_sky_2_core.flux_networks_shard": "Flux Networks Shard",
+  "item.to_the_sky_2_core.jdt_shard": "Just Dire Things Shard",
+
+  "block.to_the_sky_2_core.compressed_grout": "Compressed Grout",
+  "block.to_the_sky_2_core.compressed_iron_block": "Compressed Iron Block",
+  "block.to_the_sky_2_core.compressed_gold_block": "Compressed Gold Block",
+  "block.to_the_sky_2_core.compressed_diamond_block": "Compressed Diamond Block",
+  "block.to_the_sky_2_core.compressed_redstone_block": "Compressed Redstone Block",
+  "block.to_the_sky_2_core.compressed_coal_block": "Compressed Coal Block",
+  "block.to_the_sky_2_core.compressed_copper_block": "Compressed Copper Block",
+  "block.to_the_sky_2_core.compressed_nickel_block": "Compressed Nickel Block",
+  "block.to_the_sky_2_core.compressed_tin_block": "Compressed Tin Block",
+  "block.to_the_sky_2_core.compressed_blaze_block": "Compressed Blaze Block",
+
+  "block.to_the_sky_2_core.tier_1_agglomerate": "Tier 1 Agglomerate",
+  "block.to_the_sky_2_core.compressed_tier_1_agglomerate": "Compressed Tier 1 Agglomerate",
+  "block.to_the_sky_2_core.tier_2_agglomerate": "Tier 2 Agglomerate",
+  "block.to_the_sky_2_core.compressed_tier_2_agglomerate": "Compressed Tier 2 Agglomerate",
+
+  "block.to_the_sky_2_core.tier_1_crafter_wall": "Tier 1 Crafter Wall",
+  "block.to_the_sky_2_core.tier_2_crafter_wall": "Tier 2 Crafter Wall",
+  "block.to_the_sky_2_core.tier_3_crafter_wall": "Tier 3 Crafter Wall",
+  "block.to_the_sky_2_core.nexus_factory_wall": "Nexus Factory Wall"
 }

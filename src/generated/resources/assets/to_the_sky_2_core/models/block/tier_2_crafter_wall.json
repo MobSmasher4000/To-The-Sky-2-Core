@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "to_the_sky_2_core:block/walls/tier_2_crafter_wall"
+  }
+}

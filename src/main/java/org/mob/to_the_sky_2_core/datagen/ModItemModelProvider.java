@@ -34,8 +34,21 @@ public class ModItemModelProvider extends ItemModelProvider {
                 "t3/", List.of(ModItems.TIER_3_SMALL_SHARD, ModItems.TIER_3_MEDIUM_SHARD, ModItems.TIER_3_LARGE_SHARD)
         );
 
+        List<DeferredItem<Item>> cores = List.of(
+                ModItems.BOTANIA_CORE, ModItems.CREATE_CORE, ModItems.DRACONIC_EVOLUTION_CORE,
+                ModItems.JDT_CORE, ModItems.MEKANISM_CORE, ModItems.POWAH_CORE
+        );
+
+        List<DeferredItem<Item>> shards = List.of(
+                ModItems.BOTANIA_SHARD, ModItems.CREATE_SHARD, ModItems.DRACONIC_EVOLUTION_SHARD,
+                ModItems.JDT_SHARD, ModItems.MEKANISM_SHARD, ModItems.POWAH_SHARD
+        );
+
         registerTieredItems("core", core_map);
         registerTieredItems("shard", shard_map);
+
+        registerCoreShard("core", cores);
+        registerCoreShard("shard", shards);
 
         simpleItem(ModItems.COMPLETION_TROPHY);
 
@@ -59,4 +72,15 @@ public class ModItemModelProvider extends ItemModelProvider {
             }
         }
     }
+
+    private void registerCoreShard(String category, List<DeferredItem<Item>> items) {
+        for (DeferredItem<Item> item : items) {
+            String itemPath = item.getId().getPath();
+            String texturePath = "item/" + category + "/" + itemPath;
+
+            withExistingParent(itemPath, ResourceLocation.parse("item/generated"))
+                    .texture("layer0", modLoc(texturePath));
+        }
+    }
+
 }

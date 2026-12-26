@@ -3,6 +3,24 @@
     "to_the_sky_2_core:core_crafter_tier_1_controller",
     "to_the_sky_2_core:core_crafter_tier_2_controller",
     "to_the_sky_2_core:core_crafter_tier_3_controller",
-    "to_the_sky_2_core:nexus_factory_controller"
+    "to_the_sky_2_core:nexus_factory_controller",
+    "to_the_sky_2_core:compressed_grout",
+    "to_the_sky_2_core:compressed_iron_block",
+    "to_the_sky_2_core:compressed_gold_block",
+    "to_the_sky_2_core:compressed_diamond_block",
+    "to_the_sky_2_core:compressed_redstone_block",
+    "to_the_sky_2_core:compressed_coal_block",
+    "to_the_sky_2_core:compressed_copper_block",
+    "to_the_sky_2_core:compressed_nickel_block",
+    "to_the_sky_2_core:compressed_tin_block",
+    "to_the_sky_2_core:compressed_blaze_block",
+    "to_the_sky_2_core:tier_1_agglomerate",
+    "to_the_sky_2_core:compressed_tier_1_agglomerate",
+    "to_the_sky_2_core:tier_2_agglomerate",
+    "to_the_sky_2_core:compressed_tier_2_agglomerate",
+    "to_the_sky_2_core:tier_1_crafter_wall",
+    "to_the_sky_2_core:tier_2_crafter_wall",
+    "to_the_sky_2_core:tier_3_crafter_wall",
+    "to_the_sky_2_core:nexus_factory_wall"
   ]
 }

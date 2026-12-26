@@ -19,10 +19,28 @@ public class ModBlockTagGenerator extends BlockTagsProvider {
     @Override
     protected void addTags(HolderLookup.Provider provider) {
         this.tag(BlockTags.MINEABLE_WITH_PICKAXE)
-                .add(ModBlocks.CORE_CRAFTER_TIER_1_CONTROLLER.get())
-                .add(ModBlocks.CORE_CRAFTER_TIER_2_CONTROLLER.get())
-                .add(ModBlocks.CORE_CRAFTER_TIER_3_CONTROLLER.get())
-                .add(ModBlocks.NEXUS_FACTORY_CONTROLLER.get())
+                .add(ModBlocks.CORE_CRAFTER_TIER_1_CONTROLLER.get(),
+                        ModBlocks.CORE_CRAFTER_TIER_2_CONTROLLER.get(),
+                        ModBlocks.CORE_CRAFTER_TIER_3_CONTROLLER.get(),
+                        ModBlocks.NEXUS_FACTORY_CONTROLLER.get(),
+                        ModBlocks.COMPRESSED_GROUT.get(),
+                        ModBlocks.COMPRESSED_IRON_BLOCK.get(),
+                        ModBlocks.COMPRESSED_GOLD_BLOCK.get(),
+                        ModBlocks.COMPRESSED_DIAMOND_BLOCK.get(),
+                        ModBlocks.COMPRESSED_REDSTONE_BLOCK.get(),
+                        ModBlocks.COMPRESSED_COAL_BLOCK.get(),
+                        ModBlocks.COMPRESSED_COPPER_BLOCK.get(),
+                        ModBlocks.COMPRESSED_NICKEL_BLOCK.get(),
+                        ModBlocks.COMPRESSED_TIN_BLOCK.get(),
+                        ModBlocks.COMPRESSED_BLAZE_BLOCK.get(),
+                        ModBlocks.TIER_1_AGGLOMERATE.get(),
+                        ModBlocks.COMPRESSED_TIER_1_AGGLOMERATE.get(),
+                        ModBlocks.TIER_2_AGGLOMERATE.get(),
+                        ModBlocks.COMPRESSED_TIER_2_AGGLOMERATE.get(),
+                        ModBlocks.TIER_1_CRAFTER_WALL.get(),
+                        ModBlocks.TIER_2_CRAFTER_WALL.get(),
+                        ModBlocks.TIER_3_CRAFTER_WALL.get(),
+                        ModBlocks.NEXUS_FACTORY_WALL.get())
         ;
     }
 }

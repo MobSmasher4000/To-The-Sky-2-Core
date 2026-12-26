@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "to_the_sky_2_core:item/shard/draconic_evolution_shard"
+  }
+}

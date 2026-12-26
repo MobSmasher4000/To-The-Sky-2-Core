@@ -1,0 +1,6 @@
+{
+  "parent": "neoforge:item/bucket_drip",
+  "loader": "neoforge:fluid_container",
+  "fluid": "to_the_sky_2_core:molten_grout",
+  "apply_tint": true
+}

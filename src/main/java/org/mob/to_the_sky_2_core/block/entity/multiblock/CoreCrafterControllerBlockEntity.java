@@ -22,13 +22,11 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.neoforged.neoforge.capabilities.Capabilities;
-import net.neoforged.neoforge.energy.IEnergyStorage;
 import net.neoforged.neoforge.fluids.FluidStack;
 import net.neoforged.neoforge.fluids.capability.IFluidHandler;
 import net.neoforged.neoforge.items.IItemHandler;
 import net.neoforged.neoforge.items.ItemHandlerHelper;
 import org.jetbrains.annotations.Nullable;
-import org.mob.mob_lib.block.entity.hatch.EnergyInputHatchBlockEntity;
 import org.mob.mob_lib.block.entity.hatch.FluidInputHatchBlockEntity;
 import org.mob.mob_lib.block.entity.hatch.ItemInputHatchBlockEntity;
 import org.mob.mob_lib.block.entity.hatch.ItemOutputHatchBlockEntity;
@@ -49,11 +47,9 @@ public class CoreCrafterControllerBlockEntity extends BlockEntity implements Men
 
     private int progress = 0;
     private int maxProgress = 600; // 30 sec
-    private static final int ENERGY_PER_TICK = 100;
 
     private final List<IItemHandler> itemInputHatches = new ArrayList<>();
     private final List<IItemHandler> itemOutputHatches = new ArrayList<>();
-    private final List<IEnergyStorage> energyInputHatches = new ArrayList<>();
     private final List<IFluidHandler> fluidInputHatches = new ArrayList<>();
 
     public CoreCrafterControllerBlockEntity(BlockPos pos, BlockState blockState) {
@@ -137,9 +133,6 @@ public class CoreCrafterControllerBlockEntity extends BlockEntity implements Men
                 } else if (be instanceof FluidInputHatchBlockEntity) {
                     IFluidHandler handler = level.getCapability(Capabilities.FluidHandler.BLOCK, targetPos, null);
                     if (handler != null) fluidInputHatches.add(handler);
-                } else if (be instanceof EnergyInputHatchBlockEntity) {
-                    IEnergyStorage storage = level.getCapability(Capabilities.EnergyStorage.BLOCK, targetPos, null);
-                    if (storage != null) energyInputHatches.add(storage);
                 }
             }
         }
@@ -148,7 +141,6 @@ public class CoreCrafterControllerBlockEntity extends BlockEntity implements Men
     private void unlinkHatches() {
         this.itemInputHatches.clear();
         this.itemOutputHatches.clear();
-        this.energyInputHatches.clear();
         this.fluidInputHatches.clear();
     }
 
@@ -198,25 +190,6 @@ public class CoreCrafterControllerBlockEntity extends BlockEntity implements Men
         }
     }
 
-    private boolean tryExtractEnergy(int amount, boolean simulate) {
-        int extractedTotal = 0;
-        for (IEnergyStorage storage : energyInputHatches) {
-            extractedTotal += storage.extractEnergy(amount - extractedTotal, true);
-            if (extractedTotal >= amount) break;
-        }
-
-        if (extractedTotal < amount) return false;
-
-        if (!simulate) {
-            int remainingToExtract = amount;
-            for (IEnergyStorage storage : energyInputHatches) {
-                if (remainingToExtract <= 0) break;
-                remainingToExtract -= storage.extractEnergy(remainingToExtract, false);
-            }
-        }
-        return true;
-    }
-
     private boolean tryInsertOutput(ItemStack output, boolean simulate) {
         ItemStack remaining = output.copy();
         for (IItemHandler handler : itemOutputHatches) {
@@ -250,7 +223,7 @@ public class CoreCrafterControllerBlockEntity extends BlockEntity implements Men
     }
 
     private void processRecipe(Level level) {
-        if (itemInputHatches.isEmpty() || itemOutputHatches.isEmpty() || energyInputHatches.isEmpty() || fluidInputHatches.isEmpty()) return;
+        if (itemInputHatches.isEmpty() || itemOutputHatches.isEmpty() || fluidInputHatches.isEmpty()) return;
 
         Optional<RecipeHolder<CoreCrafterRecipe>> match = getRecipe(level);
         if (match.isEmpty()) {
@@ -263,17 +236,15 @@ public class CoreCrafterControllerBlockEntity extends BlockEntity implements Men
 
         if (!tryInsertOutput(outputResult, true)) return;
 
-        if (tryExtractEnergy(ENERGY_PER_TICK, false)) {
-            this.progress++;
-            if (this.progress >= maxProgress) {
-                consumeRecipeIngredients(recipe);
-                for (FluidStack req : recipe.getFluidInputs()) {
-                    consumeFluid(req);
-                }
-                tryInsertOutput(outputResult.copy(), false);
-                this.progress = 0;
-                setChanged();
+        this.progress++;
+        if (this.progress >= maxProgress) {
+            consumeRecipeIngredients(recipe);
+            for (FluidStack req : recipe.getFluidInputs()) {
+                consumeFluid(req);
             }
+            tryInsertOutput(outputResult.copy(), false);
+            this.progress = 0;
+            setChanged();
         }
     }
 
